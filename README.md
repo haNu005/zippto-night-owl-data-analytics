@@ -104,9 +104,30 @@ Accio-project/
 
 ## Visual Highlights
 
+All 8 analytical charts below are generated directly from verified, non-PII aggregate files in `outputs/`:
+
+### 1. Timestamp Audit: UTC → IST (+05:30) Alignment Proof
+![UTC to IST Timestamp Conversion Proof](assets/fig1_utc_conversion_proof.png)
+
+### 2. 16-Week Clean Delivered Order Volume (Week 9 Night Owl Launch)
+![16-Week Clean Delivered Order Volume](assets/fig2_weekly_launch_trend.png)
+
+### 3. Net GMV Ranking & Night Contribution Margin by City (Q2 & Q7)
+![City Net GMV and Night CM per Order](assets/fig3_city_net_gmv_and_cm.png)
+
+### 4. Per-Order Contribution Margin Waterfall — Night vs. Day (Q6)
 ![Night vs Day Unit Economics Waterfall](assets/fig4_unit_economics_waterfall.png)
-![Free-Delivery Experiment Forest Plot](assets/fig7_experiment_forest.png)
+
+### 5. Store-Level Night Viability: Actual vs. Break-Even Orders/Night (16 Stores)
 ![Store Break-Even Analysis](assets/fig5_store_breakeven.png)
+
+### 6. Refund Rate & 6-Hour Lag Trap vs. On-Time Delivery Performance (Q9 & Q5)
+![Refund Trap and On-Time Delivery](assets/fig6_refund_trap_and_ontime.png)
+
+### 7. Free-Delivery A/B Experiment: Order Lift vs. Variable CM Destruction (Q12)
+![Free-Delivery Experiment Forest Plot](assets/fig7_experiment_forest.png)
+
+### 8. Four-Week Extrapolated Night Orders Forecast (23 Nov – 20 Dec 2026)
 ![4-Week Extrapolated Night Orders Forecast](assets/fig8_forecast_4w.png)
 
 ---

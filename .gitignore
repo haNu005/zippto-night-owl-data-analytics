@@ -1,0 +1,65 @@
+# Raw & original dataset directories (DO NOT COMMIT)
+1797833337810-zippto_night_owl_v1.1/
+data/
+raw/
+*.zip
+*.tar.gz
+*.7z
+
+# Raw & sensitive customer-level data files
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+
+# Explicitly allow ONLY non-sensitive aggregate outputs and synthetic demo data
+!outputs/reconciliation_table.csv
+!outputs/experiment_diagnostics.csv
+!outputs/city_metrics_aggregate.csv
+!outputs/daily_metrics_aggregate.csv
+!outputs/weekly_metrics_aggregate.csv
+!outputs/hourly_metrics_aggregate.csv
+!outputs/store_night_aggregate.csv
+!outputs/utc_conversion_proof.csv
+!outputs/experiment_by_city_aggregate.csv
+!outputs/experiment_weekly_aggregate.csv
+!outputs/forecast_4w.csv
+!data_synthetic/*.csv
+
+# Environment variables, secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.toml
+.streamlit/secrets.toml
+credentials.json
+*_credentials*
+*_token*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+.vscode/
+.idea/

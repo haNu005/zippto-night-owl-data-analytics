@@ -1,0 +1,55 @@
+{
+  "raw_rows": 340249,
+  "after_order_id_dedup": 336547,
+  "semantic_duplicates_removed": 3702,
+  "exact_all_col_duplicates_only": 1133,
+  "missed_semantic_duplicates": 2569,
+  "test_rows_after_dedup": 900,
+  "cancelled_non_test_after_dedup": 8661,
+  "refund_rows_non_test_after_dedup": 10005,
+  "delivered_clean_16w": 316981,
+  "raw_utc_rows": 102224,
+  "raw_ist_rows": 238025,
+  "source_system_counts": {
+    "app": 238025,
+    "legacy_pos": 102224
+  },
+  "status_raw_counts": {
+    "DELIVERED": 321328,
+    "REFUNDED": 10128,
+    "CANCELLED": 8793
+  },
+  "test_raw_count": 917,
+  "city_raw_counts": {
+    "Bengaluru": 80300,
+    "Mumbai": 72839,
+    "Gurugram": 42640,
+    "Hyderabad": 42111,
+    "Bombay": 15687,
+    "mumbai": 15577,
+    "bengaluru ": 11624,
+    "Bangalore": 11578,
+    "BLR": 11501,
+    "Gurgaon": 9228,
+    "gurugram": 9088,
+    "hyderabad ": 9041,
+    "Hyd": 9035
+  },
+  "city_canonical_counts_clean_16w": {
+    "Bengaluru": 107135,
+    "Mumbai": 97030,
+    "Gurugram": 56772,
+    "Hyderabad": 56044
+  },
+  "refund_lag_hours": 6.0,
+  "refund_day_night_crossovers_since_launch": {
+    "orig_night_stamped_day": 1357,
+    "orig_day_stamped_night": 1459,
+    "pre_launch_stamped_post_launch": 33
+  },
+  "refund_ratio_stats": {
+    "full_refunds": 66,
+    "partial_refunds": 9939,
+    "mean_ratio_when_refunded": 0.6000689867056236
+  }
+}

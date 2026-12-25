@@ -1,0 +1,8 @@
+pandas==2.3.3
+numpy==2.4.3
+streamlit==1.55.0
+plotly==7.3.0
+matplotlib==3.11.2
+reportlab>=4.2,<5
+pillow>=11,<13
+pypdf==7.4.2
